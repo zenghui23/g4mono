@@ -4,12 +4,12 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "g4mono"
-version = "0.1.0"
-description = "Predict G-quadruplex formation and single-conformation likelihood for short DNA/RNA sequences (11-50 nt)."
+version = "0.2.0"
+description = "Predict G-quadruplex formation, monomorphism, and conformation (Parallel/Antiparallel/Hybrid) for DNA/RNA sequences (11-100 nt)."
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.9"
-keywords = ["bioinformatics", "g-quadruplex", "DNA", "RNA", "structural-biology"]
+keywords = ["bioinformatics", "g-quadruplex", "DNA", "RNA", "conformation", "structural-biology"]
 
 [project.scripts]
 g4mono = "g4mono.cli:main"
