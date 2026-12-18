@@ -1,0 +1,7 @@
+sequence,na_type,cation,can_form_g4,is_single_conformation,topology,source
+GGGTGGGAGGGTTGGG,DNA,K+,1,1,Parallel,PDB:1XAV_like
+AGGGTTAGGGTTAGGGTTAGGG,DNA,K+,1,0,Polymorphic,Human_Telomere_K
+GGGUUGGGUUGGGUUGGG,RNA,K+,1,1,Parallel,Canonical_RNA_G4
+GGGGTTAGGGTTAGGGTTAGGGTTAGGG,DNA,K+,1,0,Polymorphic,Extra_Tract_Control
+ATCGATCGATCGATCG,DNA,K+,0,0,Non-G4,Negative_Control
+AUGCAUGCAUGCAUGC,RNA,K+,0,0,Non-G4,Negative_Control_RNA
